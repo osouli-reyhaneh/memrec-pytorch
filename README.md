@@ -41,8 +41,7 @@ Epoch 05 | Loss: 0.5253 | Hit@10: 0.3040 | NDCG@10: 0.1484
 
 Citation:
 
-@inproceedings{chen2026memrec,
-
+@inproceedings{chen2026memrec,<br/>
   title     = {MemRec: Collaborative Memory-Augmented Agentic Recommender System},
   author    = {Chen, Weixin and Zhao, Yuhan and Huang, Jingyuan and Ye, Zihe and Ju, Mingxuan and Zhao, Tong and Shah, Neil and Chen, Li and Zhang, Yongfeng},
   booktitle = {Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
