@@ -7,12 +7,12 @@ DOI: 10.18653/v1/2026.acl-long.2061
 
 Repository contents:
 memrec_project/
-├── .gitignore
-├── requirements.txt
-└── src/
-    ├── memory_graph.py
-    ├── memrec_engine.py
-    └── train_eval.py
+|-- .gitignore
+|-- requirements.txt
+`-- src/
+    |-- memory_graph.py
+    |-- memrec_engine.py
+    `-- train_eval.py
 
 Requirements:
 - Python 3.11
